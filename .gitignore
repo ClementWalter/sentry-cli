@@ -1,0 +1,6 @@
+# Local Sentry config holds the auth token — never commit it.
+config.json
+.config/
+__pycache__/
+*.pyc
+.venv/
